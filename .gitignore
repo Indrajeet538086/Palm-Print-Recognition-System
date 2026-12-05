@@ -1,0 +1,15 @@
+# Environments, caches, tool backups
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+notebook_backups_before_path_fix/
+path_fix_backups/
+
+# Intermediate image folders and datasets (palm images are biometric data - keep out of git)
+[0-9][0-9]_*/
+Data*/
+MFRT image new/
+Normalized image/
+*.npy
