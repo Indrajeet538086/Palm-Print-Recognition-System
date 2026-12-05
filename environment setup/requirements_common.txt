@@ -1,0 +1,17 @@
+# Common environment for all notebooks in ROI (Python 3.11, WSL/Ubuntu)
+numpy==1.26.4
+scipy
+pandas
+mediapipe==0.10.21
+tensorflow==2.15.1
+protobuf>=4.25.3,<5
+opencv-contrib-python==4.11.0.86
+joblib
+matplotlib
+seaborn
+scikit-learn
+customtkinter
+Pillow
+jupyter
+ipykernel
+ipywidgets
