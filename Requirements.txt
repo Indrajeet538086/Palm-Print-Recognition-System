@@ -1,8 +1,18 @@
-opencv-python>=4.8.0
-mediapipe>=0.10.0
-torch>=2.0.0
-torchvision>=0.15.0
-numpy>=1.23.0
-customtkinter>=5.2.0
-pillow>=9.5.0
-scipy>=1.10.0
+# Project dependencies (Python 3.10 or 3.11). Same list as 'environment setup/requirements_common.txt'.
+# Easiest: run 'environment setup/setup_environment.py' instead of installing by hand - see 'environment setup/SETUP.md'.
+numpy==1.26.4
+scipy
+pandas
+mediapipe==0.10.21
+tensorflow==2.15.1
+protobuf>=4.25.3,<5
+opencv-contrib-python==4.11.0.86
+joblib
+matplotlib
+seaborn
+scikit-learn
+customtkinter
+Pillow
+jupyter
+ipykernel
+ipywidgets
